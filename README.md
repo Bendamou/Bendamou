@@ -1,4 +1,9 @@
- <div align="center">
+<div align="center">
+  <img src="./github-banner.png"
+       width="100%"
+       alt="Mohammed Ben Damou - Software Engineer"/>
+</div>
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mohammed+Ben+Damou+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Java+%26+Spring+Boot+Developer+%E2%98%95;AI+%26+LLM+Enthusiast+%F0%9F%A4%96" alt="Typing SVG" />
 
