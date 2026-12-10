@@ -4,7 +4,7 @@
  
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:3fb950,50:2ea043,100:238636&height=240&section=header&text=MOHAMMED%20BEN%20DAMOU&fontSize=42&fontColor=374151&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20AI&descSize=16&descColor=374151&descAlignY=58&animation=fadeIn" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=3FB950&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Full-Stack+Developer+%F0%9F%92%BB;%24+stack+%E2%86%92+Java+%26+Spring+Boot+%E2%98%95;%24+exploring+%E2%86%92+LLMs%2C+RAG+%26+AI+Agents+%F0%9F%A4%96;%24+git+commit+-m+%22Building+ideas+into+software%22+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=3FB950&center=true&vCenter=true&width=750&lines=%24+whoami+%E2%86%92+Full-Stack+Developer+%F0%9F%92%BB;%24+backend+%E2%86%92+Java+%2F+Spring+Boot+%2F+Node.js+%E2%98%95;%24+frontend+%E2%86%92+JavaScript+%26+TypeScript+%F0%9F%92%BB;%24+exploring+%E2%86%92+LLMs%2C+RAG+%26+AI+Agents+%F0%9F%A4%96;%24+git+commit+-m+%22Building+ideas+into+software%22+%F0%9F%9A%80" />
  
 <br/><br/>
  
